@@ -1,5 +1,5 @@
 # .env
 node_modules/.env
-.env
-.env
 .env.example
+config.bat
+node_modules
